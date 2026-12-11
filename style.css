@@ -294,5 +294,7 @@ blockquote {
 .footer-note { font-size: 0.85rem; opacity: 0.75; }
 
 @media (max-width: 560px) {
+  nav a:nth-child(1),
   nav a:nth-child(2) { display: none; }
+  nav a[aria-current="page"] { color: var(--ink); text-decoration: underline; }
 }
