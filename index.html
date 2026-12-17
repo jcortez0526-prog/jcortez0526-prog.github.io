@@ -8,7 +8,10 @@
   <link rel="icon" type="image/png" href="logo.png" />
   <meta property="og:title" content="Wavelearn — English Learning Apps" />
   <meta property="og:description" content="English learning apps built by a teacher with 13+ years in the classroom. Home of Articula." />
-  <meta property="og:image" content="logo.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jcortez0526-prog.github.io/" />
+  <meta property="og:image" content="https://jcortez0526-prog.github.io/logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -114,9 +117,32 @@
         <p class="eyebrow">Contact</p>
         <h2>Talk to Wavelearn</h2>
         <p>
-          Students, teachers, and partners — we read everything.
+          Students, teachers, and partners — we read everything. Leave your name
+          and email with your question, and we'll reply personally.
         </p>
-        <a class="contact-email" href="mailto:wavelearn8@gmail.com">Contact us</a>
+
+        <form class="lead-form" id="lead-form" novalidate>
+          <div class="form-row">
+            <label for="lead-name">Name</label>
+            <input id="lead-name" name="name" type="text" autocomplete="name" required maxlength="120" placeholder="Your name" />
+          </div>
+          <div class="form-row">
+            <label for="lead-email">Email</label>
+            <input id="lead-email" name="email" type="email" autocomplete="email" required maxlength="320" placeholder="you@example.com" />
+          </div>
+          <div class="form-row">
+            <label for="lead-question">Your question</label>
+            <textarea id="lead-question" name="question" required rows="5" maxlength="4000" placeholder="Questions, ideas, feedback — anything you'd like to ask Wavelearn"></textarea>
+          </div>
+          <div class="hp" aria-hidden="true">
+            <label for="lead-website">Website</label>
+            <input id="lead-website" name="website" type="text" tabindex="-1" autocomplete="off" />
+          </div>
+          <button class="btn btn-primary lead-submit" id="lead-submit" type="submit">Send message</button>
+          <p class="form-status" id="lead-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <p class="contact-alt">Prefer email? <a href="mailto:wavelearn8@gmail.com">Contact us</a></p>
       </div>
     </section>
   </main>
@@ -128,5 +154,7 @@
       <p class="footer-note">Official developer page of Wavelearn · <a href="privacy.html">Privacy Policy</a> · <a href="mailto:wavelearn8@gmail.com">Contact us</a></p>
     </div>
   </footer>
+  <script src="lead-config.js"></script>
+  <script src="lead-form.js"></script>
 </body>
 </html>
